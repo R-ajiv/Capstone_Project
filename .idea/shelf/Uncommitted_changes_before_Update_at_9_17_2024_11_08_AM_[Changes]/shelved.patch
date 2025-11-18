@@ -1,0 +1,16 @@
+Index: index.js
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+diff --git a/index.js b/index.js
+new file mode 100644
+--- /dev/null	(date 1726549954976)
++++ b/index.js	(date 1726549954976)
+@@ -0,0 +1,6 @@
++const express = require('express');
++const dotenv = require('dotenv');
++
++const app = express();
++dotenv.config();
++

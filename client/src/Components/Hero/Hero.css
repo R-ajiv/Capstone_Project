@@ -1,0 +1,104 @@
+.hero{
+    height:100vh;
+    background: linear-gradient(180deg,#DEF7E7,#e1ffea22 60%);
+    display:flex;
+  
+}
+.hero-left{
+    
+    flex:1;
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    gap:20px;
+    padding-left: 100px;
+    line-height: 1.1;
+ 
+
+}
+.hero-left h2{
+    color:#090909;
+    font-size: 26px;
+    font-weight: 600;
+}
+.hero-left p{
+    color:#171717;
+    font-size:70px ;
+    font-weight:600 ;
+}
+
+.plant-icon{
+    display: flex;
+    align-items: center;
+    gap:20px;
+}
+.plant-icon img{
+    width:50px;
+    margin-bottom: 20px;
+
+
+}
+
+/* .hero-latest-btn{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    width: 350px;
+    height: 50px;
+    border-radius: 75px;
+    margin-top: 30px;
+    background: #4CAF50; 
+    color: white;
+    font-size: 22px;
+    font-weight: 500;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); 
+    transition: background 0.3s ease; 
+} */
+
+.hero-latest-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    width: 350px;
+    height: 50px;
+    border-radius: 75px;
+    margin-top: 30px;
+    background: #4CAF50; /* Changed to a plant-themed green */
+    color: white;
+    font-size: 22px;
+    font-weight: 500;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Added subtle shadow for depth */
+    transition: background 0.3s ease; /* Smooth transition for hover effect */
+}
+
+.hero-latest-btn button {
+    background: none;
+    border: none;
+    color: inherit;
+    font-size: inherit;
+    font-weight: inherit;
+    cursor: pointer;
+}
+
+.hero-latest-btn:hover {
+    background-color: white;
+    border: 1px solid #4CAF50;
+    color: #4CAF50;
+}
+
+.hero-latest-btn .arrow-icon {
+    transition: filter 0.3s ease; /* Smooth transition for hover effect */
+}
+.hero-latest-btn:hover .arrow-icon {
+    filter: invert(42%) sepia(84%) saturate(366%) hue-rotate(75deg) brightness(92%) contrast(89%); /* Green color filter */
+}
+
+.hero-right{
+    
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
